@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обратная связь | Дружковка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="feedback.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="bar wrap">
+      <a class="brand" href="index.html">Дружковка</a>
+      <nav aria-label="Основное меню">
+        <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="infrastructure.html">Инфраструктура</a></li>
+        <li><a href="culture.html">Культура и искусство</a></li>
+        <li><a href="developer.html">О разработчике</a></li>
+        <li><a href="feedback.html" aria-current="page">Обратная связь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <section class="section">
+      <h1>Обратная связь</h1>
+      <p class="lead">Напиши отзыв о сайте или предложи дополнение к материалам о городе.</p>
+      <form class="feedback" id="feedback" method="post" aria-describedby="form-note">
+        <fieldset>
+          <legend>Сообщение разработчику</legend>
+          <p id="form-note">В учебной версии после проверки сообщение сохраняется в файл на твоём устройстве.</p>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" pattern=".*\S.*">
+          <label for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="6" required minlength="5" maxlength="2000" aria-describedby="message-note"></textarea>
+          <small id="message-note">От 5 до 2000 символов.</small>
+          <div class="actions">
+            <button type="submit" class="button">Отправить</button>
+            <button type="reset">Очистить</button>
+          </div>
+          <output id="feedback-status" aria-live="polite"></output>
+          <noscript><p>Для сохранения сообщения в файл включи JavaScript.</p></noscript>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <small>Лабораторная работа № 1</small>
+    <a href="developer.html">Усов Алексей</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О разработчике | Дружковка</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="bar wrap">
+      <a class="brand" href="index.html">Дружковка</a>
+      <nav aria-label="Основное меню">
+        <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="infrastructure.html">Инфраструктура</a></li>
+        <li><a href="culture.html">Культура и искусство</a></li>
+        <li><a href="developer.html" aria-current="page">О разработчике</a></li>
+        <li><a href="feedback.html">Обратная связь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <article class="section">
+      <h1>Усов Алексей</h1>
+      <div class="bio">
+        <figure class="portrait">
+          <img src="illustration.png" alt="Фрагмент конной скульптуры всадника в короне">
+          <figcaption>Фото скульптуры</figcaption>
+        </figure>
+        <h2>О разработчике</h2>
+        <p>Учусь на <strong>3-м курсе</strong> в группе <mark>ИВТ-2</mark>. Люблю путешествовать и совмещаю учёбу с работой.</p>
+        <section class="skills" aria-labelledby="skills-title">
+          <h3 id="skills-title">Навыки</h3>
+          <div class="skill"><label for="html-skill"><abbr title="HyperText Markup Language">HTML</abbr></label><span>90%</span><meter id="html-skill" min="0" max="100" value="90">90%</meter></div>
+          <div class="skill"><label for="css-skill"><abbr title="Cascading Style Sheets">CSS</abbr></label><span>80%</span><meter id="css-skill" min="0" max="100" value="80">80%</meter></div>
+          <p><small>Проценты взяты из примера в задании.</small></p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap footer">
+    <small>Лабораторная работа № 1</small>
+    <a href="developer.html">Усов Алексей</a>
+  </footer>
+</body>
+</html>
